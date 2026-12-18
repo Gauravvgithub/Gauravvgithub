@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Animated face with eyes looking around">
+<defs>
+  <radialGradient id="head" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#2a2f4a"/><stop offset="1" stop-color="#16161e"/></radialGradient>
+  <radialGradient id="iris" cx="38%" cy="38%" r="75%"><stop offset="0" stop-color="#7dcfff"/><stop offset=".55" stop-color="#bb9af7"/><stop offset="1" stop-color="#3b2f6b"/></radialGradient>
+  <linearGradient id="ringg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+</defs>
+<style>
+  .ring{transform-origin:200px 150px;animation:spin 12s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .head{animation:bob 5s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+  @keyframes blink{0%,91%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}97%{transform:scaleY(1)}}
+  .look{animation:look 10s ease-in-out infinite}
+  @keyframes look{
+    0%,100%{transform:translate(0,0)}
+    8%,22%{transform:translate(-16px,-5px)}
+    28%,42%{transform:translate(14px,-13px)}
+    48%,60%{transform:translate(16px,9px)}
+    66%,76%{transform:translate(0,14px)}
+    82%,92%{transform:translate(-8px,-14px)}
+  }
+  .brow{animation:brow 10s ease-in-out infinite}
+  @keyframes brow{0%,100%{transform:translateY(0)}28%,42%{transform:translateY(-7px)}66%,76%{transform:translateY(3px)}}
+  .dot{animation:float 4s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-14px);opacity:.9}}
+</style>
+<circle class="ring" cx="200" cy="150" r="138" fill="none" stroke="url(#ringg)" stroke-width="3" stroke-dasharray="40 30 8 30" stroke-linecap="round" opacity=".8"/>
+<circle class="dot" cx="48" cy="70" r="4" fill="#7dcfff"/>
+<circle class="dot" cx="356" cy="110" r="3" fill="#bb9af7" style="animation-delay:-1.5s"/>
+<circle class="dot" cx="340" cy="250" r="4" fill="#9ece6a" style="animation-delay:-3s"/>
+<g class="head">
+  <circle cx="200" cy="150" r="122" fill="url(#head)" stroke="#7dcfff" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="112" cy="182" r="14" fill="#f7768e" opacity=".18"/>
+  <circle cx="288" cy="182" r="14" fill="#f7768e" opacity=".18"/>
+  <g class="brow" fill="none" stroke="#c0caf5" stroke-width="5" stroke-linecap="round">
+    <path d="M108 86 Q146 70 184 84"/><path d="M216 84 Q254 70 292 86"/>
+  </g>
+  
+  <g class="eye">
+    <ellipse cx="146" cy="128" rx="38" ry="36" fill="#e6edf3" stroke="#7dcfff" stroke-width="2.5"/>
+    <g class="look">
+      <circle cx="146" cy="128" r="17" fill="url(#iris)"/>
+      <circle cx="146" cy="128" r="8" fill="#0d1117"/>
+      <circle cx="141" cy="122" r="3.5" fill="#fff" opacity=".95"/>
+    </g>
+  </g>
+  
+  <g class="eye">
+    <ellipse cx="254" cy="128" rx="38" ry="36" fill="#e6edf3" stroke="#7dcfff" stroke-width="2.5"/>
+    <g class="look">
+      <circle cx="254" cy="128" r="17" fill="url(#iris)"/>
+      <circle cx="254" cy="128" r="8" fill="#0d1117"/>
+      <circle cx="249" cy="122" r="3.5" fill="#fff" opacity=".95"/>
+    </g>
+  </g>
+  <path d="M150 218 Q200 246 250 218" fill="none" stroke="#f7768e" stroke-width="6" stroke-linecap="round">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" keyTimes="0;.5;1"
+      values="M150 218 Q200 246 250 218;M150 222 Q200 234 256 210;M150 218 Q200 246 250 218"/>
+  </path>
+</g>
+</svg>

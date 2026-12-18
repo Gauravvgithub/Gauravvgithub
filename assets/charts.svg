@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Skill levels and work focus charts">
+<style>
+  .bar{transform-box:fill-box;transform-origin:0 50%;animation:grow 6s ease-out infinite}
+  @keyframes grow{0%{transform:scaleX(0)}30%,100%{transform:scaleX(1)}}
+  .t{animation:glow 3s ease-in-out infinite}
+  @keyframes glow{0%,100%{opacity:.7}50%{opacity:1}}
+</style>
+<rect x="1" y="1" width="738" height="298" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text class="t" x="28" y="38" font-size="16" font-weight="700" fill="#7dcfff">Skill levels</text>
+<text class="t" x="500" y="38" font-size="16" font-weight="700" fill="#bb9af7">Work focus</text>
+<line x1="420" y1="24" x2="420" y2="276" stroke="#21262d"/>
+<text x="28" y="73" font-size="13" fill="#c0caf5">Frontend (React / Next.js)</text>
+  <rect x="28" y="82" width="250" height="10" rx="5" fill="#21262d"/>
+  <rect class="bar" style="animation-delay:0s" x="28" y="82" width="237.5" height="10" rx="5" fill="#7dcfff"/>
+  <text x="290" y="92" font-size="12" font-weight="700" fill="#7dcfff">95%</text><text x="28" y="117" font-size="13" fill="#c0caf5">UI / UX Design</text>
+  <rect x="28" y="126" width="250" height="10" rx="5" fill="#21262d"/>
+  <rect class="bar" style="animation-delay:0.15s" x="28" y="126" width="220" height="10" rx="5" fill="#bb9af7"/>
+  <text x="290" y="136" font-size="12" font-weight="700" fill="#bb9af7">88%</text><text x="28" y="161" font-size="13" fill="#c0caf5">Brand Identity</text>
+  <rect x="28" y="170" width="250" height="10" rx="5" fill="#21262d"/>
+  <rect class="bar" style="animation-delay:0.3s" x="28" y="170" width="205" height="10" rx="5" fill="#f7768e"/>
+  <text x="290" y="180" font-size="12" font-weight="700" fill="#f7768e">82%</text><text x="28" y="205" font-size="13" fill="#c0caf5">Backend (Node / Express)</text>
+  <rect x="28" y="214" width="250" height="10" rx="5" fill="#21262d"/>
+  <rect class="bar" style="animation-delay:0.44999999999999996s" x="28" y="214" width="200" height="10" rx="5" fill="#9ece6a"/>
+  <text x="290" y="224" font-size="12" font-weight="700" fill="#9ece6a">80%</text><text x="28" y="249" font-size="13" fill="#c0caf5">Databases (Mongo / SQL)</text>
+  <rect x="28" y="258" width="250" height="10" rx="5" fill="#21262d"/>
+  <rect class="bar" style="animation-delay:0.6s" x="28" y="258" width="185" height="10" rx="5" fill="#ff9e64"/>
+  <text x="290" y="268" font-size="12" font-weight="700" fill="#ff9e64">74%</text>
+<circle cx="600" cy="140" r="62" fill="none" stroke="#7dcfff" stroke-width="24" stroke-dashoffset="0.00" stroke-dasharray="153.82 235.73" transform="rotate(-90 600 140)">
+    <animate attributeName="stroke-dasharray" dur="7s" repeatCount="indefinite" keyTimes="0;.35;.9;1" values="0 389.56;153.82 235.73;153.82 235.73;0 389.56" begin="0.00s"/>
+  </circle><circle cx="600" cy="140" r="62" fill="none" stroke="#9ece6a" stroke-width="24" stroke-dashoffset="-155.82" stroke-dasharray="95.39 294.17" transform="rotate(-90 600 140)">
+    <animate attributeName="stroke-dasharray" dur="7s" repeatCount="indefinite" keyTimes="0;.35;.9;1" values="0 389.56;95.39 294.17;95.39 294.17;0 389.56" begin="0.25s"/>
+  </circle><circle cx="600" cy="140" r="62" fill="none" stroke="#bb9af7" stroke-width="24" stroke-dashoffset="-253.21" stroke-dasharray="75.91 313.65" transform="rotate(-90 600 140)">
+    <animate attributeName="stroke-dasharray" dur="7s" repeatCount="indefinite" keyTimes="0;.35;.9;1" values="0 389.56;75.91 313.65;75.91 313.65;0 389.56" begin="0.50s"/>
+  </circle><circle cx="600" cy="140" r="62" fill="none" stroke="#f7768e" stroke-width="24" stroke-dashoffset="-331.12" stroke-dasharray="56.43 333.12" transform="rotate(-90 600 140)">
+    <animate attributeName="stroke-dasharray" dur="7s" repeatCount="indefinite" keyTimes="0;.35;.9;1" values="0 389.56;56.43 333.12;56.43 333.12;0 389.56" begin="0.75s"/>
+  </circle>
+<text x="600" y="137" text-anchor="middle" font-size="13" fill="#8b949e">What I</text>
+<text x="600" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#e6edf3">build</text>
+<circle cx="500" cy="238" r="5" fill="#7dcfff"/><text x="512" y="242" font-size="12" fill="#c0caf5">Frontend 40%</text><circle cx="610" cy="238" r="5" fill="#9ece6a"/><text x="622" y="242" font-size="12" fill="#c0caf5">Backend 25%</text><circle cx="500" cy="260" r="5" fill="#bb9af7"/><text x="512" y="264" font-size="12" fill="#c0caf5">UI / UX 20%</text><circle cx="610" cy="260" r="5" fill="#f7768e"/><text x="622" y="264" font-size="12" fill="#c0caf5">Branding 15%</text>
+</svg>

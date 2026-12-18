@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="thepdimafia.com">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#f7768e"/></linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bb9af7" stop-opacity=".45"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="100%" cy="100%" r="80%"><stop offset="0" stop-color="#f7768e" stop-opacity=".22"/><stop offset="1" stop-color="#f7768e" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .run{animation:run 4s linear infinite}
+  @keyframes run{to{stroke-dashoffset:-100}}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 5s ease-out infinite}
+  @keyframes draw{0%{stroke-dashoffset:1}45%,100%{stroke-dashoffset:0}}
+  .fadein{animation:fadein 5s ease-out infinite}
+  @keyframes fadein{0%,25%{opacity:0}55%,100%{opacity:1}}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3);opacity:0}}
+</style>
+<rect x="1" y="1" width="418" height="218" rx="16" fill="#0d1117"/>
+<rect x="1" y="1" width="418" height="218" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="418" height="218" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<rect class="run" x="1" y="1" width="418" height="218" rx="16" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="22 78"/>
+<circle cx="28" cy="28" r="4.5" fill="#f7768e"/><circle cx="44" cy="28" r="4.5" fill="#e0af68"/><circle cx="60" cy="28" r="4.5" fill="#9ece6a"/>
+<circle class="pulse" cx="344" cy="27" r="4" fill="#9ece6a"/><circle cx="344" cy="27" r="4" fill="#9ece6a"/>
+<text x="356" y="31" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#9ece6a">LIVE</text>
+<path class="fadein" d="M284.0 76.4 L300.0 74.8 L316.0 68.0 L332.0 69.7 L348.0 63.0 L364.0 58.0 L380.0 60.5 L396.0 48.7 L396 84 L284 84 Z" fill="url(#a)"/>
+<path class="draw" d="M284.0 76.4 L300.0 74.8 L316.0 68.0 L332.0 69.7 L348.0 63.0 L364.0 58.0 L380.0 60.5 L396.0 48.7" pathLength="1" fill="none" stroke="#bb9af7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="108" font-size="21" font-weight="700" fill="#e6edf3">thepdimafia.com</text>
+<text x="24" y="133" font-size="13" fill="#8b949e">Custom-branded website with a</text>
+<text x="24" y="151" font-size="13" fill="#8b949e">bold, memorable visual identity.</text>
+<rect x="24" y="168" width="58" height="26" rx="13" fill="#bb9af7" fill-opacity=".12" stroke="#bb9af7" stroke-opacity=".55"/><text x="53" y="185" text-anchor="middle" font-size="11.5" fill="#bb9af7" font-weight="600">UI/UX</text><rect x="90" y="168" width="80" height="26" rx="13" fill="#bb9af7" fill-opacity=".12" stroke="#bb9af7" stroke-opacity=".55"/><text x="130" y="185" text-anchor="middle" font-size="11.5" fill="#bb9af7" font-weight="600">Branding</text><rect x="178" y="168" width="44" height="26" rx="13" fill="#bb9af7" fill-opacity=".12" stroke="#bb9af7" stroke-opacity=".55"/><text x="200" y="185" text-anchor="middle" font-size="11.5" fill="#bb9af7" font-weight="600">Web</text>
+</svg>
